@@ -1,0 +1,11 @@
+# Ensure shell scripts have LF line endings
+*.sh text eol=lf
+
+# Text files
+*.txt text
+*.md text
+
+# Terraform files
+*.tf text
+*.tfvars text
+*.hcl text

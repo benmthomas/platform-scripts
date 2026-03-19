@@ -1,0 +1,51 @@
+# Terraform/OpenTofu/Terragrunt files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Terraform state backups created by tf_state_rm.sh
+state.backup.*
+terraform.tfstate.backup.*
+
+# Azure CLI credentials and sensitive files
+.azure/
+
+# Environment variables and secrets
+.env
+.env.local
+*.key
+*.pem
+*.p12
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.iml
+
+# Backup files
+*.bak
+*.backup
+
+# Logs
+*.log
+logs/
+
+# Sensitive configuration files
+*credentials*
+*secrets*
